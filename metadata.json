@@ -1,0 +1,6 @@
+{
+  "name": "Impossible Object Builder",
+  "description": "An interactive voxel-style 3D builder using Three.js that allows users to construct impossible objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
